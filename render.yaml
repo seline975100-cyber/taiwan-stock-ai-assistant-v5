@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: taiwan-stock-ai
+    env: python
+    plan: free
+    buildCommand: echo "No dependencies"
+    startCommand: python app.py
